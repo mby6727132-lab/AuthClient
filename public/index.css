@@ -30,7 +30,7 @@ body {
     -moz-font-smoothing: antialiased;
     -ms-font-smoothing: antialiased;
     -o-font-smoothing: antialiased;
-    font-smoothing: antialiased;
+    -font-smoothing: antialiased;
 }
 
 button,
@@ -71,7 +71,7 @@ input[type="checkbox"] {
 
     #todoapp h1 {
         position: absolute;
-        top: -120px;
+        top: -100px;
         width: 100%;
         font-size: 70px;
         font-weight: bold;
@@ -620,9 +620,9 @@ body {
 
     .todoapp h1 {
         position: absolute;
-        top: -155px;
+        top: -100px;
         width: 100%;
-        font-size: 100px;
+        font-size: 60px;
         font-weight: 100;
         text-align: center;
         color: #194350;
